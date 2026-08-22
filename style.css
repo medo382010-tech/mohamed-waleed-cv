@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background: #f3f6fb;
+    color: #222;
+    line-height: 1.8;
+}
+
+/* الهيدر */
+.hero {
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #0f172a, #2563eb);
+}
+
+.profile {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+.hero h2 {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* الأقسام */
+.section {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.section h2 {
+    color: #172554;
+    font-size: 30px;
+}
+
+.line {
+    width: 90px;
+    height: 4px;
+    background: #2563eb;
+    margin: 10px 0 25px;
+    border-radius: 10px;
+}
+
+/* الكروت */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #eff6ff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #1d4ed8;
+    margin-bottom: 8px;
+}
+
+/* الشهادة */
+.certificate {
+    text-align: center;
+}
+
+.certificate h3 {
+    color: #1d4ed8;
+    font-size: 26px;
+}
+
+.certificate img {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto 0;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+}
+
+/* الفوتر */
+footer {
+    margin-top: 40px;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* الموبايل */
+@media (max-width: 700px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+}
